@@ -1,0 +1,15 @@
+{
+	"slug": "app-ideas",
+	"name": "App Ideas",
+	"version": "1.0.0",
+	"blurb": "Notes on app concepts, including a map of nearby friends who share thoughts and a platform linking vegan restaurants to plastic-free packaging and musicians.",
+	"repo": "wolfwdavid/ck-app-ideas",
+	"live": "https://wolfwdavid.github.io/ck-app-ideas/",
+	"data": {
+		"kind": "collection",
+		"notes": 8,
+		"images": 0,
+		"documents": 0,
+		"media": 0
+	}
+}
